@@ -1,0 +1,17 @@
+# CzechPolitiNet configuration
+# Default location: ~/.config/czechpolitinet/config.toml
+
+# Path to SQLite database (default: ~/.local/share/czechpolitinet/czechpolitinet.db)
+# database_path = "/path/to/czechpolitinet.db"
+
+# Hlídač státu API token (get free token at https://www.hlidacstatu.cz/api/v2/)
+# hlidac_api_token = "your-token-here"
+
+[http]
+user_agent = "CzechPolitiNet/0.1 (OSINT research tool)"
+rate_limit_per_second = 5
+timeout_seconds = 30
+
+[dns]
+servers = ["8.8.8.8", "1.1.1.1"]
+timeout_seconds = 10
